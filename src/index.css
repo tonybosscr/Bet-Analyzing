@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --app-bg: #050811; /* Ultra Premium Obsidian Navy */
+  --app-card: #0d1222; /* Sophisticated Tech Blue-Grey Card */
+  --app-border: #1e293b; /* Refined Slate Border */
+  --app-text: #f8fafc; /* Super crisp high-contrast off-white text */
+  --app-muted: #94a3b8; /* Calibrated secondary slate reading text */
+  --app-text-dark: #cbd5e1; /* Smooth midtone details */
+}
+
+.theme-light {
+  --app-bg: #f8fafc; /* Crisp architectural off-white */
+  --app-card: #ffffff; /* Solid white modules */
+  --app-border: #e2e8f0; /* Soft contemporary border */
+  --app-text: #0f172a; /* Ink charcoal deep gray body */
+  --app-muted: #64748b; /* Midtone secondary slate reading text */
+  --app-text-dark: #334155; /* Soft contrast detail text */
+}
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-slate-900: var(--app-bg);
+  --color-slate-800: var(--app-card);
+  --color-slate-700: var(--app-border);
+  --color-slate-100: var(--app-text);
+  --color-white: var(--app-text);
+  --color-slate-400: var(--app-muted);
+  --color-slate-300: var(--app-text-dark);
+  --color-slate-500: var(--app-muted);
+}
+
+/* Custom modern scrollbars across all engines & frameworks */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(16, 185, 129, 0.4) rgba(13, 18, 34, 0.4);
+}
+
+.theme-light * {
+  scrollbar-color: rgba(59, 130, 246, 0.4) rgba(226, 232, 240, 0.4);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(13, 18, 34, 0.4);
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(16, 185, 129, 0.35);
+  border-radius: 99px;
+  border: 1px solid transparent;
+  background-clip: padding-box;
+  transition: background 0.3s ease;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(52, 211, 153, 0.85);
+  border: 1px solid transparent;
+  background-clip: padding-box;
+}
+
+/* Light Theme overrides for scrollbars */
+.theme-light ::-webkit-scrollbar-track {
+  background: rgba(226, 232, 240, 0.5);
+}
+.theme-light ::-webkit-scrollbar-thumb {
+  background: rgba(59, 130, 246, 0.35);
+}
+.theme-light ::-webkit-scrollbar-thumb:hover {
+  background: rgba(37, 99, 235, 0.85);
+}
+
+/* Custom scrollbar utility classes used in panels */
+.custom-scrollbar::-webkit-scrollbar,
+.scrollbar-thin::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.custom-scrollbar::-webkit-scrollbar-track,
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: rgba(5, 8, 17, 0.2);
+  border-radius: 99px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb,
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(52, 211, 153, 0.35);
+  border-radius: 99px;
+  border: 1px solid transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover,
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: rgba(52, 211, 153, 0.8);
+}
+
+/* Premium input focus transitions */
+input, select, textarea {
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Glassmorphism utility */
+.premium-glass {
+  background: rgba(13, 18, 34, 0.45);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.theme-light .premium-glass {
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}

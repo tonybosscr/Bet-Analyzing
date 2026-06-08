@@ -1,0 +1,6 @@
+{
+  "name": "Football Trading Engine",
+  "description": "Multi-Phase Real-Time Football Analytics, Capital Allocation, and In-Play Hedging application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
